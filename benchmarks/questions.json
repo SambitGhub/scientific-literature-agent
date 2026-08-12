@@ -1,0 +1,47 @@
+[
+    {
+        "id": "q_1",
+        "question": "How do generative adversarial networks perform in image synthesis?",
+        "domain": "Machine Learning",
+        "difficulty": "medium",
+        "ground_truth_paper_keywords": ["generative models", "GAN"],
+        "expected_concepts": ["adversarial loss", "generator", "discriminator"],
+        "expected_answer_keywords": ["synthesis", "adversarial"]
+    },
+    {
+        "id": "q_2",
+        "question": "What are the latest advancements in transformer architectures?",
+        "domain": "NLP",
+        "difficulty": "easy",
+        "ground_truth_paper_keywords": ["transformers", "attention"],
+        "expected_concepts": ["self-attention", "feed-forward"],
+        "expected_answer_keywords": ["transformer", "architecture"]
+    },
+    {
+        "id": "q_3",
+        "question": "How can synthetic data improve tabular ML models?",
+        "domain": "Machine Learning",
+        "difficulty": "hard",
+        "ground_truth_paper_keywords": ["synthetic data", "tabular ML"],
+        "expected_concepts": ["data augmentation", "privacy"],
+        "expected_answer_keywords": ["tabular", "performance"]
+    },
+    {
+        "id": "q_4",
+        "question": "What is the state-of-the-art in semantic segmentation?",
+        "domain": "Computer Vision",
+        "difficulty": "medium",
+        "ground_truth_paper_keywords": ["segmentation", "semantic"],
+        "expected_concepts": ["pixel-wise classification", "encoder-decoder"],
+        "expected_answer_keywords": ["accuracy", "segmentation"]
+    },
+    {
+        "id": "q_5",
+        "question": "Describe numerical methods for convex optimization.",
+        "domain": "Mathematics",
+        "difficulty": "hard",
+        "ground_truth_paper_keywords": ["optimization", "numerical methods"],
+        "expected_concepts": ["gradient descent", "Newton's method"],
+        "expected_answer_keywords": ["convergence", "convex"]
+    }
+]
